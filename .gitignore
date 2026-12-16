@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dataset files
+datasets/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env# Exclude duplicate and temporary project files
+/-Intelligent-Cloud-Seeding-Decision-System/
+/Cloud_Seeding_Project.ipynb.ipynb
+/Untitled.ipynb
