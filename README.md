@@ -12,6 +12,28 @@ and estimates rainfall intensity using machine learning.
 
 
 
+\## Application Screenshots
+
+
+
+\### Cloud Seeding Application
+
+!\[Cloud Seeding App](assets/screenshots/cloud-seeding-app.png.png)
+
+
+
+\### Weather Input Interface
+
+!\[Weather Input](assets/screenshots/cloud-seeding-app1.png.png)
+
+
+
+\### Rainfall Prediction Results
+
+!\[Prediction Results](assets/screenshots/cloud-seeding-app2.png.png)
+
+
+
 This project combines machine learning and weather data analysis to support
 
 rainfall assessment.
