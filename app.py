@@ -38,13 +38,8 @@ st.warning(
 
 BASE_DIR = Path(__file__).resolve().parent
 
-MODEL_DIR = BASE_DIR / "datasets" / "models"
+MODEL_DIR = BASE_DIR / "models"
 
-DATASET_PATH = (
-    BASE_DIR
-    / "datasets"
-    / "Tamilnadu_and_Puducherry_weather_2022_cleaned.csv"
-)
 
 
 # --------------------------------------------------
@@ -84,9 +79,15 @@ def load_models():
 
 @st.cache_data
 def load_intensity_thresholds():
-    return joblib.load(
+
+    thresholds = joblib.load(
         MODEL_DIR / "rain_intensity_thresholds.pkl"
     )
+
+    low_limit = float(thresholds["low"])
+    moderate_limit = float(thresholds["moderate"])
+
+    return low_limit, moderate_limit
 # --------------------------------------------------
 # 5. WEATHER INPUT DEFAULT VALUES
 # --------------------------------------------------
